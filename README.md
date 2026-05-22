@@ -109,14 +109,54 @@ chal bata max
 Output:
 
 99
-Supported Keywords 🎤
-HoneyLang	Meaning
-chal bata	print
-peg	variable
-lele	input
-dope shope	if
-blue eyes	loop
-yo yo honey singh	end block
+
+HoneyLang Keywords 🎤
+
+chal bata
+
+Used for printing output.
+
+chal bata "HELLO"
+
+peg
+
+Used for creating variables.
+
+peg x = 10
+
+lele
+
+Used for taking user input.
+
+lele name
+
+dope shope
+
+Used for conditional statements (if).
+
+dope shope x > 10:
+
+    chal bata "BIG"
+
+yo yo honey singh
+
+blue eyes
+
+Used for loops.
+
+blue eyes item in arr:
+
+    chal bata item
+
+yo yo honey singh
+
+
+yo yo honey singh
+
+Used to end blocks.
+
+yo yo honey singh
+
 
 Features 🚀
 Custom syntax
