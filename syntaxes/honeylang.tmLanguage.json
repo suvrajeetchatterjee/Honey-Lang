@@ -1,0 +1,41 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+
+    "name": "HoneyLang",
+
+    "scopeName": "source.honey",
+
+    "patterns": [
+
+        {
+            "name": "keyword.control.honeylang",
+
+            "match": "\\b(chal bata|peg|lele|dope shope|desi kalakar|blue eyes|one bottle down|yo yo honey singh|brown rang|dance with me|drop)\\b"
+        },
+
+        {
+            "name": "string.quoted.double.honeylang",
+
+            "match": "\".*?\""
+        },
+
+        {
+            "name": "constant.numeric.honeylang",
+
+            "match": "\\b[0-9]+\\b"
+        },
+
+        {
+            "name": "comment.line.double-slash.honeylang",
+
+            "match": "//.*$"
+        },
+
+        {
+            "name": "variable.other.honeylang",
+
+            "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
+        }
+
+    ]
+}

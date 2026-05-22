@@ -1,0 +1,33 @@
+{
+    "name": "honeylang",
+    "displayName": "HoneyLang",
+    "description": "Yo Yo Honey Singh inspired programming language",
+    "version": "0.0.1",
+    "publisher": "your-name",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "contributes": {
+
+        "languages": [{
+            "id": "honeylang",
+            "aliases": [
+                "HoneyLang",
+                "honeylang"
+            ],
+            "extensions": [
+                ".honey"
+            ],
+            "configuration": "./language-configuration.json"
+        }],
+
+        "grammars": [{
+            "language": "honeylang",
+            "scopeName": "source.honey",
+            "path": "./syntaxes/honeylang.tmLanguage.json"
+        }]
+    }
+}
